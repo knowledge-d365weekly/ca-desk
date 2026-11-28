@@ -9,3 +9,4 @@ All progress lives in the private data repo set in `js/config.js`.
 - No build step: plain HTML, CSS and JavaScript modules.
 - Bundled: pdf.js 3.11.174 (PDF reader), qrcode-generator, Inter and Outfit fonts. Nothing loads from other sites.
 - Talks only to `api.github.com`.
+ 
