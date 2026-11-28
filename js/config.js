@@ -2,7 +2,7 @@
 export const CONFIG = {
   appName: 'CA Desk',
   // GitHub organisation (or user) that owns the PRIVATE data repo
-  dataOwner: 'YOUR-ORG',
+  dataOwner: 'knowledge-d365weekly',
   // Name of the private data repo
   dataRepo: 'ca-desk-data',
   // Branch of the data repo
